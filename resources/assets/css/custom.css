@@ -1,0 +1,5 @@
+* { box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; }
+.fw-500 { font-weight: 500; }
+.fw-600 { font-weight: 600; }
+a { text-decoration: none; }
